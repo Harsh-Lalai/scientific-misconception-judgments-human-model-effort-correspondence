@@ -1,6 +1,6 @@
 ## LLMs' Intermediate Thinking Tokens Are Weak Predictors of Human Cognitive Effort in Scientific Misconception Judgments
 
-This repository contains the supplementary code for the paper titled "LLMs' Intermediate Thinking Tokens Are Weak Predictors of Human Cognitive Effort in Scientific Misconception Judgments". It includes scripts for running LLM inference on our scientific misconception dataset and evaluating model outputs.
+This repository contains the code and dataset for the paper "LLMs' Intermediate Thinking Tokens Are Weak Predictors of Human Cognitive Effort in Scientific Misconception Judgments". It includes scripts for running LLM inference and evaluating model outputs.
 
 ## Dataset
 
