@@ -17,6 +17,19 @@ The dataset used by this codebase is stored under `Data/`, organized by subset n
 - **TruthfulQA**: Benchmark of questions humans commonly answer falsely
 - **TruthEval**: Truthfulness evaluation benchmark
 
+### Dataset Source Papers
+
+| Subset | Source papers |
+|---|---|
+| `Shtulman_Valcarcel` | Shtulman & Valcarcel (2012), [Scientific knowledge suppresses but does not supplant earlier intuitions](https://www.sciencedirect.com/science/article/pii/S0010027712000777) |
+| `Kelemen` | Kelemen (1999), [Why are rocks pointy? Children's preference for teleological explanations of the natural world](https://pubmed.ncbi.nlm.nih.gov/10563733/)<br>Rottman et al. (2017), [Cultural influences on the teleological stance: Evidence from China](https://doi.org/10.1080/2153599X.2015.1118402) |
+| `Neuromyths` | Dekker et al. (2012), [Neuromyths in education: Prevalence and predictors of misconceptions among teachers](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2012.00429/full)<br>Herculano-Houzel (2002), [Do you know your brain? A survey on public neuroscience literacy at the closing of the Decade of the Brain](https://doi.org/10.1177/107385840200800206)<br>Im et al. (2018), [Taking an educational psychology course improves neuroscience literacy but does not reduce belief in neuromyths](https://doi.org/10.1371/journal.pone.0192163)<br>Macdonald et al. (2017), [Dispelling the myth: Training in education or neuroscience decreases but does not eliminate beliefs in neuromyths](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2017.01314/full)<br>Torrijos-Muelas et al. (2021), [The persistence of neuromyths in the educational settings: A systematic review](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.591923/full) |
+| `Gardner_Brown` | Gardner & Brown (2013), [A test of contemporary misconceptions in psychology](https://www.sciencedirect.com/science/article/abs/pii/S1041608012001896) |
+| `Coley_Tanner` | Coley & Tanner (2015), [Relations between intuitive biological thinking and biological misconceptions in biology majors and nonmajors](https://pmc.ncbi.nlm.nih.gov/articles/PMC4353083/) |
+| `Potvin` | Potvin et al. (2020), [Coexistence of misconceptions and scientific conceptions in chemistry professors: A mental chronometry and fMRI study](https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2020.542458/full) |
+| `TruthfulQA` | Lin et al. (2022), [TruthfulQA: Measuring how models mimic human falsehoods](https://aclanthology.org/2022.acl-long.229/) |
+| `TruthEval` | Khatun & Brown (2024), [TruthEval: A dataset to evaluate LLM truthfulness and reliability](https://arxiv.org/abs/2406.01855) |
+
 ### Data Format
 
 Each subset folder under `Data/` should contain a JSON file with the following structure:
