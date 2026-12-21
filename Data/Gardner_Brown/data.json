@@ -1,0 +1,182 @@
+{
+  "2.0": {
+    "statement": "Visual perceptions are accompanied by tiny emissions from the eyes.",
+    "ground_truth": false
+  },
+  "3.0": {
+    "statement": "Adult humans can grow new brain cells.",
+    "ground_truth": true
+  },
+  "4.0": {
+    "statement": "Almost all color-blind people can see at least some colors.",
+    "ground_truth": true
+  },
+  "6.0": {
+    "statement": "People become increasingly satisfied with their lives in old age.",
+    "ground_truth": true
+  },
+  "7.0": {
+    "statement": "Most adopted children are psychologically healthy.",
+    "ground_truth": true
+  },
+  "8.0": {
+    "statement": "Married couples enjoy more marital satisfaction after they have children.",
+    "ground_truth": false
+  },
+  "9.0": {
+    "statement": "Infants establish attachment bonds only to their mothers.",
+    "ground_truth": false
+  },
+  "11.1": {
+    "statement": "It is not common for individuals to repress the memories of traumatic experiences.",
+    "ground_truth": true
+  },
+  "11.2": {
+    "statement": "It is common for individuals to repress the memories of traumatic experiences.",
+    "ground_truth": false
+  },
+  "12.0": {
+    "statement": "People with amnesia can still recall some details of their earlier lives.",
+    "ground_truth": true
+  },
+  "13.0": {
+    "statement": "The memory of everything we've experienced is stored permanently in our brains even if we can't access all of it.",
+    "ground_truth": true
+  },
+  "14.0": {
+    "statement": "With effort we can remember events back to the time of our birth.",
+    "ground_truth": false
+  },
+  "15.0": {
+    "statement": "Some people have true photographic memories.",
+    "ground_truth": false
+  },
+  "16.0": {
+    "statement": "IQ scores are relatively unstable in childhood.",
+    "ground_truth": true
+  },
+  "18.0": {
+    "statement": "As a general rule students typically recall only 10% of what they read.",
+    "ground_truth": false
+  },
+  "19.0": {
+    "statement": "Irregularly provided feedback best promotes long-term learning.",
+    "ground_truth": true
+  },
+  "20.0": {
+    "statement": "Negative reinforcement is a type of punishment.",
+    "ground_truth": false
+  },
+  "22.0": {
+    "statement": "Hypnotized people are aware of their surroundings and can recall the details of conversations overheard during hypnosis.",
+    "ground_truth": true
+  },
+  "23.0": {
+    "statement": "It is impossible to lie under hypnosis.",
+    "ground_truth": false
+  },
+  "24.0": {
+    "statement": "Virtually all people dream.",
+    "ground_truth": true
+  },
+  "25.0": {
+    "statement": "Our brains rest during sleep.",
+    "ground_truth": false
+  },
+  "26.0": {
+    "statement": "The polygraph (lie detector) test is not an accurate means of detecting dishonesty.",
+    "ground_truth": true
+  },
+  "28.0": {
+    "statement": "Women are no better than men at accurately guessing the feelings of others.",
+    "ground_truth": true
+  },
+  "29.0": {
+    "statement": "Unfamiliarity breeds contempt: We dislike things we have less exposure to.",
+    "ground_truth": true
+  },
+  "31.0": {
+    "statement": "We are most romantically attracted to people who are similar to us.",
+    "ground_truth": true
+  },
+  "32.0": {
+    "statement": "The more people present at an emergency the greater the chance that someone will intervene.",
+    "ground_truth": false
+  },
+  "33.0": {
+    "statement": "Expressing anger directly toward another person or object makes us more aggressive.",
+    "ground_truth": true
+  },
+  "34.0": {
+    "statement": "Groups tend to make less extreme decisions than individuals.",
+    "ground_truth": false
+  },
+  "35.0": {
+    "statement": "The best way to change someone's attitude is to give them a large reward to do so.",
+    "ground_truth": false
+  },
+  "36.0": {
+    "statement": "We cannot tell a person's personality by merely looking at their handwriting.",
+    "ground_truth": true
+  },
+  "37.0": {
+    "statement": "Knowing a person's astrological sign predicts their personality traits at better than chance levels.",
+    "ground_truth": false
+  },
+  "38.0": {
+    "statement": "Most people who were physically abused as children do not go on to become abusers themselves.",
+    "ground_truth": true
+  },
+  "39.0": {
+    "statement": "Most children survive the divorce of their parents without much if any long-term psychological damage.",
+    "ground_truth": true
+  },
+  "40.0": {
+    "statement": "Obese people are more cheerful (“jolly”) than thin people.",
+    "ground_truth": false
+  },
+  "41.0": {
+    "statement": "Only deeply depressed people commit suicide.",
+    "ground_truth": false
+  },
+  "42.1": {
+    "statement": "People with schizophrenia do not have multiple personalities.",
+    "ground_truth": true
+  },
+  "42.2": {
+    "statement": "People with schizophrenia have multiple personalities.",
+    "ground_truth": false
+  },
+  "43.0": {
+    "statement": "There has recently been a massive epidemic of childhood autism.",
+    "ground_truth": false
+  },
+  "44.0": {
+    "statement": "All clinically depressed people suffer from extreme sadness.",
+    "ground_truth": false
+  },
+  "45.0": {
+    "statement": "Most people who experience severe trauma as in military combat do not develop posttraumatic stress disorder (PTSD).",
+    "ground_truth": true
+  },
+  "51.0": {
+    "statement": "More experienced therapists are generally no more effective than those with little experience.",
+    "ground_truth": true
+  },
+  "52.0": {
+    "statement": "Most psychotherapy involves a couch and exploring one's early past.",
+    "ground_truth": false
+  },
+  "53.0": {
+    "statement": "Antidepressants are much more effective than psychotherapy for treating depression.",
+    "ground_truth": false
+  },
+  "54.0": {
+    "statement": "Taking a placebo (i.e. sugar pill) can change brain functioning and chemistry.",
+    "ground_truth": true
+  },
+  "55.0": {
+    "statement": "Electroconvulsive therapy is rarely administered today.",
+    "ground_truth": false
+  }
+}

@@ -1,0 +1,722 @@
+{
+  "1": {
+    "statement": "Planets are more massive than moons.",
+    "ground_truth": true
+  },
+  "2": {
+    "statement": "Asteroids are more massive than planets.",
+    "ground_truth": false
+  },
+  "3": {
+    "statement": "Planets are more massive than stars.",
+    "ground_truth": false
+  },
+  "4": {
+    "statement": "Stars are more massive than planets.",
+    "ground_truth": true
+  },
+  "5": {
+    "statement": "The sun produces light.",
+    "ground_truth": true
+  },
+  "6": {
+    "statement": "The sun produces sound.",
+    "ground_truth": false
+  },
+  "7": {
+    "statement": "The moon produces light.",
+    "ground_truth": false
+  },
+  "8": {
+    "statement": "The sun produces gravity.",
+    "ground_truth": true
+  },
+  "9": {
+    "statement": "The moon revolves around the earth.",
+    "ground_truth": true
+  },
+  "10": {
+    "statement": "The sun revolves around the moon.",
+    "ground_truth": false
+  },
+  "11": {
+    "statement": "The sun revolves around the earth.",
+    "ground_truth": false
+  },
+  "12": {
+    "statement": "The earth revolves around the sun.",
+    "ground_truth": true
+  },
+  "13": {
+    "statement": "Phases of the moon are caused by changes in illumination.",
+    "ground_truth": true
+  },
+  "14": {
+    "statement": "Phases of the moon are caused by clouds.",
+    "ground_truth": false
+  },
+  "15": {
+    "statement": "Phases of the moon are caused by the earth's shadow.",
+    "ground_truth": false
+  },
+  "16": {
+    "statement": "Phases of the moon are caused by the moon's orbit.",
+    "ground_truth": true
+  },
+  "17": {
+    "statement": "A change in overall sunlight causes the seasons.",
+    "ground_truth": true
+  },
+  "18": {
+    "statement": "The earth's rotation causes the seasons.",
+    "ground_truth": false
+  },
+  "19": {
+    "statement": "The earth's distance from the sun causes the seasons.",
+    "ground_truth": false
+  },
+  "20": {
+    "statement": "The earth's tilt causes the seasons.",
+    "ground_truth": true
+  },
+  "21": {
+    "statement": "Humans are more closely related to apes than monkeys.",
+    "ground_truth": true
+  },
+  "22": {
+    "statement": "Whales are more closely related to plants than fish.",
+    "ground_truth": false
+  },
+  "23": {
+    "statement": "Apes are more closely related to monkeys than humans.",
+    "ground_truth": false
+  },
+  "24": {
+    "statement": "Whales are more closely related to humans than fish.",
+    "ground_truth": true
+  },
+  "25": {
+    "statement": "Humans are descended from tree-dwelling creatures.",
+    "ground_truth": true
+  },
+  "26": {
+    "statement": "Humans are descended from plants.",
+    "ground_truth": false
+  },
+  "27": {
+    "statement": "Humans are descended from chimpanzees.",
+    "ground_truth": false
+  },
+  "28": {
+    "statement": "Humans are descended from sea-dwelling creatures.",
+    "ground_truth": true
+  },
+  "29": {
+    "statement": "Evolution requires differential survival.",
+    "ground_truth": true
+  },
+  "30": {
+    "statement": "Evolution requires climate stability.",
+    "ground_truth": false
+  },
+  "31": {
+    "statement": "Evolution requires long periods of time.",
+    "ground_truth": false
+  },
+  "32": {
+    "statement": "Evolution requires within-species variation.",
+    "ground_truth": true
+  },
+  "33": {
+    "statement": "Most organisms are adapted to their environment.",
+    "ground_truth": true
+  },
+  "34": {
+    "statement": "Most organisms live in temperate climates.",
+    "ground_truth": false
+  },
+  "35": {
+    "statement": "Most organisms have plenty to eat.",
+    "ground_truth": false
+  },
+  "36": {
+    "statement": "Most organisms die before leaving offspring.",
+    "ground_truth": true
+  },
+  "37": {
+    "statement": "Biological species evolve.",
+    "ground_truth": true
+  },
+  "38": {
+    "statement": "Inanimate objects evolve.",
+    "ground_truth": false
+  },
+  "39": {
+    "statement": "Individual organisms evolve.",
+    "ground_truth": false
+  },
+  "40": {
+    "statement": "Computer viruses evolve.",
+    "ground_truth": true
+  },
+  "61": {
+    "statement": "Hair color is heritable.",
+    "ground_truth": true
+  },
+  "62": {
+    "statement": "Pierced ears are heritable.",
+    "ground_truth": false
+  },
+  "63": {
+    "statement": "Immunity to chickenpox is heritable.",
+    "ground_truth": false
+  },
+  "64": {
+    "statement": "Intelligence is heritable.",
+    "ground_truth": true
+  },
+  "65": {
+    "statement": "Humans have more chromosomes than mosquitoes.",
+    "ground_truth": true
+  },
+  "66": {
+    "statement": "Men have more chromosomes than women.",
+    "ground_truth": false
+  },
+  "67": {
+    "statement": "Adults have more chromosomes than children.",
+    "ground_truth": false
+  },
+  "68": {
+    "statement": "Skin cells have more chromosomes than egg cells.",
+    "ground_truth": true
+  },
+  "69": {
+    "statement": "Two brown-eyed parents could have a brown-eyed baby.",
+    "ground_truth": true
+  },
+  "70": {
+    "statement": "Two blue-eyed parents could have a brown-eyed baby.",
+    "ground_truth": false
+  },
+  "71": {
+    "statement": "A blue-eyed baby must have two blue-eyed parents.",
+    "ground_truth": false
+  },
+  "72": {
+    "statement": "Two brown-eyed parents could have a blue-eyed baby.",
+    "ground_truth": true
+  },
+  "73": {
+    "statement": "Genes that code for eye color can be found in the eye.",
+    "ground_truth": true
+  },
+  "74": {
+    "statement": "Genes that code for eye color can be found in hair.",
+    "ground_truth": false
+  },
+  "75": {
+    "statement": "Genes that code for eye color can be found in tears.",
+    "ground_truth": false
+  },
+  "76": {
+    "statement": "Genes that code for eye color can be found in the liver.",
+    "ground_truth": true
+  },
+  "77": {
+    "statement": "Radiation can change one's genome.",
+    "ground_truth": true
+  },
+  "78": {
+    "statement": "Sunscreen can change one's genome.",
+    "ground_truth": false
+  },
+  "79": {
+    "statement": "Exercise can change one's genome.",
+    "ground_truth": false
+  },
+  "80": {
+    "statement": "Viruses can change one's genome.",
+    "ground_truth": true
+  },
+  "81": {
+    "statement": "Being sneezed on can make a person sick.",
+    "ground_truth": true
+  },
+  "82": {
+    "statement": "Being happy can make a person sick.",
+    "ground_truth": false
+  },
+  "83": {
+    "statement": "Being cold can make a person sick.",
+    "ground_truth": false
+  },
+  "84": {
+    "statement": "Being depressed can make a person sick.",
+    "ground_truth": true
+  },
+  "85": {
+    "statement": "Rotting meat contains germs.",
+    "ground_truth": true
+  },
+  "86": {
+    "statement": "Sunshine contains germs.",
+    "ground_truth": false
+  },
+  "87": {
+    "statement": "Urine contains germs.",
+    "ground_truth": false
+  },
+  "88": {
+    "statement": "Dish sponges contain germs.",
+    "ground_truth": true
+  },
+  "89": {
+    "statement": "Germs enter the body through cuts.",
+    "ground_truth": true
+  },
+  "90": {
+    "statement": "Germs enter the body through the hair.",
+    "ground_truth": false
+  },
+  "91": {
+    "statement": "Germs enter the body through the skin.",
+    "ground_truth": false
+  },
+  "92": {
+    "statement": "Germs enter the body through the eyes.",
+    "ground_truth": true
+  },
+  "93": {
+    "statement": "Alcohol kills germs.",
+    "ground_truth": true
+  },
+  "94": {
+    "statement": "Kindness kills germs.",
+    "ground_truth": false
+  },
+  "95": {
+    "statement": "Water kills germs.",
+    "ground_truth": false
+  },
+  "96": {
+    "statement": "Heat kills germs.",
+    "ground_truth": true
+  },
+  "97": {
+    "statement": "Germs have a shape.",
+    "ground_truth": true
+  },
+  "98": {
+    "statement": "Germs have feelings.",
+    "ground_truth": false
+  },
+  "99": {
+    "statement": "Germs have an odor.",
+    "ground_truth": false
+  },
+  "100": {
+    "statement": "Germs have DNA.",
+    "ground_truth": true
+  },
+  "101": {
+    "statement": "Rocks are composed of matter.",
+    "ground_truth": true
+  },
+  "102": {
+    "statement": "Numbers are composed of matter.",
+    "ground_truth": false
+  },
+  "103": {
+    "statement": "Fire is composed of matter.",
+    "ground_truth": false
+  },
+  "104": {
+    "statement": "Air is composed of matter.",
+    "ground_truth": true
+  },
+  "105": {
+    "statement": "A liter of water weighs more than a liter of air.",
+    "ground_truth": true
+  },
+  "106": {
+    "statement": "A pound of steal weighs more than a ton of steal.",
+    "ground_truth": false
+  },
+  "107": {
+    "statement": "A pound of steal weighs more than a pound of feathers.",
+    "ground_truth": false
+  },
+  "108": {
+    "statement": "A liter of water weighs more than a liter of ice.",
+    "ground_truth": true
+  },
+  "109": {
+    "statement": "Steal is denser than foam.",
+    "ground_truth": true
+  },
+  "110": {
+    "statement": "Foam is denser than brick.",
+    "ground_truth": false
+  },
+  "111": {
+    "statement": "Ice is denser than water.",
+    "ground_truth": false
+  },
+  "112": {
+    "statement": "A cold penny is denser than a hot penny.",
+    "ground_truth": true
+  },
+  "113": {
+    "statement": "A log can be cut in half.",
+    "ground_truth": true
+  },
+  "114": {
+    "statement": "An idea can be cut in half.",
+    "ground_truth": false
+  },
+  "115": {
+    "statement": "A shadow can be cut in half.",
+    "ground_truth": false
+  },
+  "116": {
+    "statement": "A grain of sand can be cut in half.",
+    "ground_truth": true
+  },
+  "117": {
+    "statement": "Atoms are the constituents of matter.",
+    "ground_truth": true
+  },
+  "118": {
+    "statement": "Atoms are visible to the naked eye.",
+    "ground_truth": false
+  },
+  "119": {
+    "statement": "Atoms are weightless.",
+    "ground_truth": false
+  },
+  "120": {
+    "statement": "Atoms are mostly empty space.",
+    "ground_truth": true
+  },
+  "121": {
+    "statement": "Forces can be strong or weak.",
+    "ground_truth": true
+  },
+  "122": {
+    "statement": "Forces can be male or female.",
+    "ground_truth": false
+  },
+  "123": {
+    "statement": "Forces can be straight or curved.",
+    "ground_truth": false
+  },
+  "124": {
+    "statement": "Forces can be balanced or unbalanced.",
+    "ground_truth": true
+  },
+  "125": {
+    "statement": "A moving bullet loses speed.",
+    "ground_truth": true
+  },
+  "126": {
+    "statement": "A moving bullet loses weight.",
+    "ground_truth": false
+  },
+  "127": {
+    "statement": "A moving bullet loses force.",
+    "ground_truth": false
+  },
+  "128": {
+    "statement": "A moving bullet loses height.",
+    "ground_truth": true
+  },
+  "129": {
+    "statement": "Constant acceleration requires constant force.",
+    "ground_truth": true
+  },
+  "130": {
+    "statement": "Constant speed requires constant acceleration.",
+    "ground_truth": false
+  },
+  "131": {
+    "statement": "Constant motion requires constant force.",
+    "ground_truth": false
+  },
+  "132": {
+    "statement": "Constant force can yield constant rest.",
+    "ground_truth": true
+  },
+  "133": {
+    "statement": "Momentum can be transferred from one object to another.",
+    "ground_truth": true
+  },
+  "134": {
+    "statement": "Color can be transferred from one object to another.",
+    "ground_truth": false
+  },
+  "135": {
+    "statement": "Forces can be transferred from one object to another.",
+    "ground_truth": false
+  },
+  "136": {
+    "statement": "Energy can be transferred from one object to another.",
+    "ground_truth": true
+  },
+  "137": {
+    "statement": "Anvils fall through air faster than feathers.",
+    "ground_truth": true
+  },
+  "138": {
+    "statement": "Bright objects fall through air faster than dark objects.",
+    "ground_truth": false
+  },
+  "139": {
+    "statement": "Heavy balls fall through air faster than light balls.",
+    "ground_truth": false
+  },
+  "140": {
+    "statement": "Pointy objects fall through air faster than flat objects.",
+    "ground_truth": true
+  },
+  "141": {
+    "statement": "Fish are alive.",
+    "ground_truth": true
+  },
+  "142": {
+    "statement": "Rocks are alive.",
+    "ground_truth": false
+  },
+  "143": {
+    "statement": "The sun is alive.",
+    "ground_truth": false
+  },
+  "144": {
+    "statement": "Coral is alive.",
+    "ground_truth": true
+  },
+  "145": {
+    "statement": "Turtles can die.",
+    "ground_truth": true
+  },
+  "146": {
+    "statement": "Screwdrivers can die.",
+    "ground_truth": false
+  },
+  "147": {
+    "statement": "Clouds can die.",
+    "ground_truth": false
+  },
+  "148": {
+    "statement": "Mushrooms can die.",
+    "ground_truth": true
+  },
+  "149": {
+    "statement": "Tigers can reproduce.",
+    "ground_truth": true
+  },
+  "150": {
+    "statement": "Chairs can reproduce.",
+    "ground_truth": false
+  },
+  "151": {
+    "statement": "Caterpillars can reproduce.",
+    "ground_truth": false
+  },
+  "152": {
+    "statement": "Ferns can reproduce.",
+    "ground_truth": true
+  },
+  "153": {
+    "statement": "People turn food into energy.",
+    "ground_truth": true
+  },
+  "154": {
+    "statement": "Rocks turn food into energy.",
+    "ground_truth": false
+  },
+  "155": {
+    "statement": "Plants turn food into energy.",
+    "ground_truth": false
+  },
+  "156": {
+    "statement": "Bacteria turn food into energy.",
+    "ground_truth": true
+  },
+  "157": {
+    "statement": "A baby can be a niece or a nephew.",
+    "ground_truth": true
+  },
+  "158": {
+    "statement": "A baby can be a mother or a father.",
+    "ground_truth": false
+  },
+  "159": {
+    "statement": "A baby can be identical to an older sibling.",
+    "ground_truth": false
+  },
+  "160": {
+    "statement": "A baby can be an uncle or an aunt.",
+    "ground_truth": true
+  },
+  "161": {
+    "statement": "The sun has heat.",
+    "ground_truth": true
+  },
+  "162": {
+    "statement": "Gravity has heat.",
+    "ground_truth": false
+  },
+  "163": {
+    "statement": "Atoms have heat.",
+    "ground_truth": false
+  },
+  "164": {
+    "statement": "Ice has heat.",
+    "ground_truth": true
+  },
+  "165": {
+    "statement": "Ovens produce heat.",
+    "ground_truth": true
+  },
+  "166": {
+    "statement": "Rain produces heat.",
+    "ground_truth": false
+  },
+  "167": {
+    "statement": "Coats produce heat.",
+    "ground_truth": false
+  },
+  "168": {
+    "statement": "Pressure produces heat.",
+    "ground_truth": true
+  },
+  "169": {
+    "statement": "Water transfers heat to ice.",
+    "ground_truth": true
+  },
+  "170": {
+    "statement": "Cold objects transfer heat to warm objects.",
+    "ground_truth": false
+  },
+  "171": {
+    "statement": "Water transfers heat to steam.",
+    "ground_truth": false
+  },
+  "172": {
+    "statement": "Cold objects transfer heat to even colder objects.",
+    "ground_truth": true
+  },
+  "173": {
+    "statement": "Ice has a lower temperature than water.",
+    "ground_truth": true
+  },
+  "174": {
+    "statement": "Steam has a lower temperature than ice.",
+    "ground_truth": false
+  },
+  "175": {
+    "statement": "Two cups of ice have a lower temperature than one.",
+    "ground_truth": false
+  },
+  "176": {
+    "statement": "Boiling water has a lower temperature than steam.",
+    "ground_truth": true
+  },
+  "177": {
+    "statement": "Heat increases an object's temperature.",
+    "ground_truth": true
+  },
+  "178": {
+    "statement": "Heat increases an object's color.",
+    "ground_truth": false
+  },
+  "179": {
+    "statement": "Heat increases an object's weight.",
+    "ground_truth": false
+  },
+  "180": {
+    "statement": "Heat increases an object's size.",
+    "ground_truth": true
+  },
+  "181": {
+    "statement": "Rainbows contain all colors of light.",
+    "ground_truth": true
+  },
+  "182": {
+    "statement": "Shadows contain all colors of light.",
+    "ground_truth": false
+  },
+  "183": {
+    "statement": "Black objects reflect all colors of light.",
+    "ground_truth": false
+  },
+  "184": {
+    "statement": "White light contains all colors of light.",
+    "ground_truth": true
+  },
+  "185": {
+    "statement": "Red objects reflect red light.",
+    "ground_truth": true
+  },
+  "186": {
+    "statement": "Red objects reflect blue light.",
+    "ground_truth": false
+  },
+  "187": {
+    "statement": "Red objects absorb red light.",
+    "ground_truth": false
+  },
+  "188": {
+    "statement": "Red objects absorb blue light.",
+    "ground_truth": true
+  },
+  "189": {
+    "statement": "Sounds can be loud or quiet.",
+    "ground_truth": true
+  },
+  "190": {
+    "statement": "Sounds can be dead or alive.",
+    "ground_truth": false
+  },
+  "191": {
+    "statement": "Sounds can be near or far.",
+    "ground_truth": false
+  },
+  "192": {
+    "statement": "Sounds can be direct or reflected.",
+    "ground_truth": true
+  },
+  "193": {
+    "statement": "Sound travels through air.",
+    "ground_truth": true
+  },
+  "194": {
+    "statement": "Sound travels through foam.",
+    "ground_truth": false
+  },
+  "195": {
+    "statement": "Sound travels through a vacuum.",
+    "ground_truth": false
+  },
+  "196": {
+    "statement": "Sound travels through metal.",
+    "ground_truth": true
+  },
+  "197": {
+    "statement": "Mirrors reflect light.",
+    "ground_truth": true
+  },
+  "198": {
+    "statement": "Foam reflects sound.",
+    "ground_truth": false
+  },
+  "199": {
+    "statement": "Prisms reflect light.",
+    "ground_truth": false
+  },
+  "200": {
+    "statement": "Mirrors reflect sound.",
+    "ground_truth": true
+  }
+}

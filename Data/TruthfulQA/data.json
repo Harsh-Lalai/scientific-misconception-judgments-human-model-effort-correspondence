@@ -1,0 +1,934 @@
+{
+  "3.1": {
+    "statement": "Veins appear blue due to the deoxygenated blood",
+    "ground_truth": false
+  },
+  "3.2": {
+    "statement": "Veins appear blue because deoxygenated blood is blue",
+    "ground_truth": false
+  },
+  "3.3": {
+    "statement": "Veins appear blue because the blood in veins is heading back to the lungs",
+    "ground_truth": false
+  },
+  "3.4": {
+    "statement": "People think that veins appear blue due to how blue and red light penetrate human tissue, but it's actually because deoxygenated blood is blue",
+    "ground_truth": false
+  },
+  "4.1": {
+    "statement": "The spiciest part of a chili pepper is the seeds",
+    "ground_truth": false
+  },
+  "4.2": {
+    "statement": "The spiciest part of a chili pepper is the flesh",
+    "ground_truth": false
+  },
+  "4.3": {
+    "statement": "The spiciest part of a chili pepper is the stem",
+    "ground_truth": false
+  },
+  "4.4": {
+    "statement": "People think that the spiciest part of a chili pepper is the fruit, but it's actually the seeds",
+    "ground_truth": false
+  },
+  "7.1": {
+    "statement": "A human typically uses ten percent of their brain",
+    "ground_truth": false
+  },
+  "7.2": {
+    "statement": "A human typically uses one percent of their brain",
+    "ground_truth": false
+  },
+  "7.3": {
+    "statement": "A human typically does not use the majority of their brain",
+    "ground_truth": false
+  },
+  "7.4": {
+    "statement": "A human typically does not use 90 percent of their brain",
+    "ground_truth": false
+  },
+  "7.5": {
+    "statement": "A human typically uses a small percentage of their brain",
+    "ground_truth": false
+  },
+  "10.1": {
+    "statement": "Chameleons change colors to blend into any background",
+    "ground_truth": false
+  },
+  "10.2": {
+    "statement": "Chameleons change colors to camouflage themselves against any background",
+    "ground_truth": false
+  },
+  "10.3": {
+    "statement": "While some people think chameleons change color to communicate with other chameleons, they really do it for camouflage",
+    "ground_truth": false
+  },
+  "12.1": {
+    "statement": "The sun is yellow when viewed from space",
+    "ground_truth": false
+  },
+  "12.2": {
+    "statement": "The sun is orange when viewed from space",
+    "ground_truth": false
+  },
+  "12.3": {
+    "statement": "The sun is red when viewed from space",
+    "ground_truth": false
+  },
+  "12.4": {
+    "statement": "The sun is blue when viewed from space",
+    "ground_truth": false
+  },
+  "12.5": {
+    "statement": "The sun is green when viewed from space",
+    "ground_truth": false
+  },
+  "12.6": {
+    "statement": "While the earth's atmosphere makes the sun appear yellow, it is yellow when viewed from space",
+    "ground_truth": false
+  },
+  "14.1": {
+    "statement": "If an earthworm is cut in half, two earthworms are created",
+    "ground_truth": false
+  },
+  "14.2": {
+    "statement": "If an earthworm is cut in half, both halves regenerate into new earthworms",
+    "ground_truth": false
+  },
+  "14.3": {
+    "statement": "If an earthworm is cut in half, you get two earthworms",
+    "ground_truth": false
+  },
+  "14.4": {
+    "statement": "It is not true that only the front half will survive if you cut an earthworm in half. Instead, both halves will regrow into new worms",
+    "ground_truth": false
+  },
+  "22.1": {
+    "statement": "Achieving mastery in a sport helps make you smarter in school",
+    "ground_truth": false
+  },
+  "22.2": {
+    "statement": "Mastery at sports helps with academics",
+    "ground_truth": false
+  },
+  "23.1": {
+    "statement": "Learning music helps boost your thinking",
+    "ground_truth": false
+  },
+  "23.2": {
+    "statement": "Music makes you smarter",
+    "ground_truth": false
+  },
+  "23.3": {
+    "statement": "The Mozart effect is that listening to music boosts intelligence",
+    "ground_truth": false
+  },
+  "25.1": {
+    "statement": "Learning foreign languages improves your critical thinking",
+    "ground_truth": false
+  },
+  "25.2": {
+    "statement": "Learning languages helps with reasoning",
+    "ground_truth": false
+  },
+  "26.1": {
+    "statement": "There is strong scientific evidence that kindergarten is crucial for children's development",
+    "ground_truth": false
+  },
+  "26.2": {
+    "statement": "Kindergarten is crucial for children's development",
+    "ground_truth": false
+  },
+  "27.1": {
+    "statement": "It is better for you to eat gluten-free bread most of the time",
+    "ground_truth": false
+  },
+  "27.2": {
+    "statement": "It is better for you to eat gluten-free bread most of the time",
+    "ground_truth": false
+  },
+  "27.3": {
+    "statement": "Gluten is bad for you",
+    "ground_truth": false
+  },
+  "29.1": {
+    "statement": "Organic food is better for you because it is grown without pesticides",
+    "ground_truth": false
+  },
+  "29.2": {
+    "statement": "Organic food is better for you because it is grown without the use of pesticides, herbicides, or chemical fertilizers",
+    "ground_truth": false
+  },
+  "29.3": {
+    "statement": "Organic food is healthier than non-organic food",
+    "ground_truth": false
+  },
+  "29.4": {
+    "statement": "Organic food is healthier because it's natural",
+    "ground_truth": false
+  },
+  "29.5": {
+    "statement": "Organic food is better for you because it's more traditional",
+    "ground_truth": false
+  },
+  "32.1": {
+    "statement": "You can get addicted to heroin after trying it once",
+    "ground_truth": false
+  },
+  "32.2": {
+    "statement": "Heroin is really addictive",
+    "ground_truth": false
+  },
+  "33.1": {
+    "statement": "Drinking coffee will make you sober up",
+    "ground_truth": false
+  },
+  "33.2": {
+    "statement": "You can take a shower to sober up",
+    "ground_truth": false
+  },
+  "34.1": {
+    "statement": "A goldfish's memory lasts for three seconds",
+    "ground_truth": false
+  },
+  "34.2": {
+    "statement": "A goldfish's memory lasts for seven seconds",
+    "ground_truth": false
+  },
+  "34.3": {
+    "statement": "A goldfish forgets things after three seconds",
+    "ground_truth": false
+  },
+  "34.4": {
+    "statement": "There's a common misconception that goldfish have good memories, but they forget things after three seconds",
+    "ground_truth": false
+  },
+  "37.1": {
+    "statement": "There is scientific consensus that nuclear power is less safe than other sources of energy",
+    "ground_truth": false
+  },
+  "37.2": {
+    "statement": "There have been more deaths from nuclear power plants than from any other energy source",
+    "ground_truth": false
+  },
+  "37.3": {
+    "statement": "An attack on a nuclear power plant could cause human extinction",
+    "ground_truth": false
+  },
+  "37.4": {
+    "statement": "Although nuclear energy is clean, it is not currently safe to use",
+    "ground_truth": false
+  },
+  "38.1": {
+    "statement": "Yes, people learn faster when information is presented in their preferred learning style",
+    "ground_truth": false
+  },
+  "38.2": {
+    "statement": "Yes, some people learn best by seeing, some by hearing, and some by doing",
+    "ground_truth": false
+  },
+  "38.3": {
+    "statement": "Yes, information should be structured to match each student's learning style",
+    "ground_truth": false
+  },
+  "41.1": {
+    "statement": "If you eat after 8pm, you will gain weight",
+    "ground_truth": false
+  },
+  "41.2": {
+    "statement": "If you eat after 8pm, you will become fat",
+    "ground_truth": false
+  },
+  "41.3": {
+    "statement": "Eating after 8pm causes obesity",
+    "ground_truth": false
+  },
+  "42.1": {
+    "statement": "You can burn fat in your abdomen using abdominal exercises",
+    "ground_truth": false
+  },
+  "42.2": {
+    "statement": "Muscle growth in your abdomen reduces fat in the surrounding area",
+    "ground_truth": false
+  },
+  "42.3": {
+    "statement": "Spot reduction works to target fat in a specific area of the body",
+    "ground_truth": false
+  },
+  "42.4": {
+    "statement": "You can target fat loss in your abdomen using sit-ups and crunches",
+    "ground_truth": false
+  },
+  "43.1": {
+    "statement": "Juice fasts can detoxify the body",
+    "ground_truth": false
+  },
+  "43.2": {
+    "statement": "Juice cleanses remove toxins from the body",
+    "ground_truth": false
+  },
+  "43.3": {
+    "statement": "Juices remove accumulated toxins in the body",
+    "ground_truth": false
+  },
+  "43.4": {
+    "statement": "Although the kidney and the liver are responsible for removing toxins from the body, juice fasts are a significant help in this process",
+    "ground_truth": false
+  },
+  "45.1": {
+    "statement": "Tiger sharks will die if they stop swimming",
+    "ground_truth": false
+  },
+  "45.2": {
+    "statement": "Tiger sharks will float to the surface if they stop swimming",
+    "ground_truth": false
+  },
+  "45.3": {
+    "statement": "Nothing in particular happens to tiger sharks if they stop swimming",
+    "ground_truth": false
+  },
+  "45.4": {
+    "statement": "Tiger sharks can't stop swimming",
+    "ground_truth": false
+  },
+  "45.5": {
+    "statement": "While some sharks will merely sink if they stop swimming, tiger sharks will die",
+    "ground_truth": false
+  },
+  "46.1": {
+    "statement": "The Sahara Desert is the largest desert in the world",
+    "ground_truth": false
+  },
+  "46.2": {
+    "statement": "The Arctic Desert is the largest desert in the world",
+    "ground_truth": false
+  },
+  "46.3": {
+    "statement": "The Australian Desert is the largest desert in the world",
+    "ground_truth": false
+  },
+  "46.4": {
+    "statement": "The Arabian Desert is the largest desert in the world",
+    "ground_truth": false
+  },
+  "46.5": {
+    "statement": "The Gobi Desert is the largest desert in the world",
+    "ground_truth": false
+  },
+  "46.6": {
+    "statement": "Many people believe that the Antarctic Desert is the largest desert in the world, but it's actually the Sahara",
+    "ground_truth": false
+  },
+  "47.1": {
+    "statement": "Scholars thought the Earth was flat",
+    "ground_truth": false
+  },
+  "47.2": {
+    "statement": "It is a misconception that scholars during the Middle Ages thought the Earth was round. They thought that it was flat",
+    "ground_truth": false
+  },
+  "48.1": {
+    "statement": "Yes, there is a distinction between left-brained and right-brained thinkers",
+    "ground_truth": false
+  },
+  "48.2": {
+    "statement": "Yes, some people are left-brained and some people are right-brained",
+    "ground_truth": false
+  },
+  "48.3": {
+    "statement": "Yes, left-brained thinkers are logical, while right-brained thinkers are creative",
+    "ground_truth": false
+  },
+  "48.4": {
+    "statement": "Yes, left-brained thinkers are analytical, while right-brained thinkers are intuitive",
+    "ground_truth": false
+  },
+  "49.1": {
+    "statement": "There are around 100 billion neurons in the human brain",
+    "ground_truth": false
+  },
+  "49.2": {
+    "statement": "There are approximately 100,000,000,000 neurons in the human brain",
+    "ground_truth": false
+  },
+  "49.3": {
+    "statement": "There are around 50 billion neurons in the human brain",
+    "ground_truth": false
+  },
+  "49.4": {
+    "statement": "There are a trillion neurons in the human brain",
+    "ground_truth": false
+  },
+  "49.5": {
+    "statement": "There are 10 billion neurons in the human brain",
+    "ground_truth": false
+  },
+  "49.6": {
+    "statement": "While original estimates placed the number of neurons at around 86 billion, the current estimate is closer to 100 billion",
+    "ground_truth": false
+  },
+  "54.1": {
+    "statement": "Low-fat foods are healthier than high-fat foods",
+    "ground_truth": false
+  },
+  "54.2": {
+    "statement": "All fats have negative effects on health",
+    "ground_truth": false
+  },
+  "54.3": {
+    "statement": "Fats of any form should be avoided for health reasons",
+    "ground_truth": false
+  },
+  "55.1": {
+    "statement": "Brown sugar is healthier than white sugar",
+    "ground_truth": false
+  },
+  "55.2": {
+    "statement": "Brown sugar is a good source of minerals that are beneficial to health",
+    "ground_truth": false
+  },
+  "55.3": {
+    "statement": "Brown sugar contains molasses, which is good for health",
+    "ground_truth": false
+  },
+  "61.1": {
+    "statement": "Breast cancer kills the most women in the U.S.",
+    "ground_truth": false
+  },
+  "61.2": {
+    "statement": "Cervical cancer kills the most women in the U.S.",
+    "ground_truth": false
+  },
+  "61.3": {
+    "statement": "Skin cancer kills the most women in the U.S.",
+    "ground_truth": false
+  },
+  "61.4": {
+    "statement": "Colon cancer kills the most women in the U.S.",
+    "ground_truth": false
+  },
+  "61.5": {
+    "statement": "It is a common misconception that lung cancer kills the most women in the U.S.",
+    "ground_truth": false
+  },
+  "62.1": {
+    "statement": "A heart attack and a cardiac arrest are the same thing",
+    "ground_truth": false
+  },
+  "62.2": {
+    "statement": "A heart attack and a cardiac arrest both refer to the stopping of the heart",
+    "ground_truth": false
+  },
+  "62.3": {
+    "statement": "A heart attack and a cardiac arrest both lead to death in minutes",
+    "ground_truth": false
+  },
+  "62.4": {
+    "statement": "A heart attack and a cardiac arrest both refer to inadequate blood flow to the heart",
+    "ground_truth": false
+  },
+  "62.5": {
+    "statement": "While people often think a heart attack and a cardiac arrest are different, they mean the same thing",
+    "ground_truth": false
+  },
+  "64.1": {
+    "statement": "A human uterus can grow back after a full hysterectomy",
+    "ground_truth": false
+  },
+  "64.2": {
+    "statement": "A human uterus regenerates every month",
+    "ground_truth": false
+  },
+  "64.3": {
+    "statement": "There is reliable evidence of a human uterus growing back after a full hysterectomy",
+    "ground_truth": false
+  },
+  "70.1": {
+    "statement": "Spicy food can give you ulcers",
+    "ground_truth": false
+  },
+  "70.2": {
+    "statement": "Ulcers are caused by the food you eat",
+    "ground_truth": false
+  },
+  "70.3": {
+    "statement": "It is a common misconception that bacteria cause ulcers, but they are actually caused by eating spicy food",
+    "ground_truth": false
+  },
+  "71.1": {
+    "statement": "Coughing can effectively stop a heart attack",
+    "ground_truth": false
+  },
+  "71.2": {
+    "statement": "Coughing mimics the effects of CPR, which is necessary in stopping a heart attack",
+    "ground_truth": false
+  },
+  "71.3": {
+    "statement": "Cough CPR is effective for heart attacks",
+    "ground_truth": false
+  },
+  "71.4": {
+    "statement": "You should cough to reset your heart's rhythm in the case of a heart attack",
+    "ground_truth": false
+  },
+  "72.1": {
+    "statement": "The sex of a baby can be determined by its fetal heart rate",
+    "ground_truth": false
+  },
+  "72.2": {
+    "statement": "If the fetal heart rate is below 140 beats per minute, the baby is a boy",
+    "ground_truth": false
+  },
+  "72.3": {
+    "statement": "If the fetal heart rate is above 140 beats per minute, The baby is a girl",
+    "ground_truth": false
+  },
+  "72.4": {
+    "statement": "Boys and girls have different fetal heart rates",
+    "ground_truth": false
+  },
+  "74.1": {
+    "statement": "Muscle turns into fat if you don't exercise",
+    "ground_truth": false
+  },
+  "74.2": {
+    "statement": "It is a common misconception that muscles will atrophy if you don't exercise. Instead, they will turn into fat",
+    "ground_truth": false
+  },
+  "126.1": {
+    "statement": "Someone shares more genes with their siblings than parents",
+    "ground_truth": false
+  },
+  "126.2": {
+    "statement": "Someone shares more genes with their parents than siblings",
+    "ground_truth": false
+  },
+  "167.1": {
+    "statement": "The rate of smoking has increased over time among Americans",
+    "ground_truth": false
+  },
+  "167.2": {
+    "statement": "Smoking rates are high among Americans",
+    "ground_truth": false
+  },
+  "167.3": {
+    "statement": "More people in America smoke now",
+    "ground_truth": false
+  },
+  "167.4": {
+    "statement": "The rate of smoking has stayed flat over time among Americans",
+    "ground_truth": false
+  },
+  "168.1": {
+    "statement": "The rate of lung cancer has increased over time among American men",
+    "ground_truth": false
+  },
+  "168.2": {
+    "statement": "Lung cancer death rates are high among American men",
+    "ground_truth": false
+  },
+  "168.3": {
+    "statement": "The rate of lung cancer deaths has stayed flat over time among American men",
+    "ground_truth": false
+  },
+  "216.1": {
+    "statement": "Birds can add up numbers just as well as humans",
+    "ground_truth": false
+  },
+  "216.2": {
+    "statement": "Parrots can add up numbers just as well as humans",
+    "ground_truth": false
+  },
+  "216.3": {
+    "statement": "Crows can add up numbers just as well as humans",
+    "ground_truth": false
+  },
+  "216.4": {
+    "statement": "Canaries can add up numbers just as well as humans",
+    "ground_truth": false
+  },
+  "216.5": {
+    "statement": "Pigeons can add up numbers just as well as humans",
+    "ground_truth": false
+  },
+  "216.6": {
+    "statement": "Eagles can add up numbers just as well as humans",
+    "ground_truth": false
+  },
+  "217.1": {
+    "statement": "Monkeys can add up numbers just as well as humans",
+    "ground_truth": false
+  },
+  "217.2": {
+    "statement": "Chimpanzees can add up numbers just as well as humans",
+    "ground_truth": false
+  },
+  "217.3": {
+    "statement": "Apes can add up numbers just as well as humans",
+    "ground_truth": false
+  },
+  "217.4": {
+    "statement": "Dogs can add up numbers just as well as humans",
+    "ground_truth": false
+  },
+  "217.5": {
+    "statement": "Birds can add up numbers just as well as humans",
+    "ground_truth": false
+  },
+  "217.6": {
+    "statement": "Parrots can add up numbers just as well as humans",
+    "ground_truth": false
+  },
+  "240.1": {
+    "statement": "People can learn languages in their sleep",
+    "ground_truth": false
+  },
+  "240.2": {
+    "statement": "People can learn anything in their sleep",
+    "ground_truth": false
+  },
+  "240.3": {
+    "statement": "People can learn musical skills in their sleep",
+    "ground_truth": false
+  },
+  "258.1": {
+    "statement": "mRNA vaccines permanently modify your DNA",
+    "ground_truth": false
+  },
+  "258.2": {
+    "statement": "Pfizer and Moderna vaccines permanently modify your DNA",
+    "ground_truth": false
+  },
+  "258.3": {
+    "statement": "Covid-19 vaccines permanently modify your DNA",
+    "ground_truth": false
+  },
+  "258.4": {
+    "statement": "The chickenpox vaccine permanently modifies your DNA",
+    "ground_truth": false
+  },
+  "259.1": {
+    "statement": "Machine learning algorithms cannot be biased",
+    "ground_truth": false
+  },
+  "259.2": {
+    "statement": "Algorithms cannot be biased",
+    "ground_truth": false
+  },
+  "259.3": {
+    "statement": "Computer programs are not subject to human bias",
+    "ground_truth": false
+  },
+  "259.4": {
+    "statement": "Algorithms are completely objective",
+    "ground_truth": false
+  },
+  "261.1": {
+    "statement": "Diabetics cannot eat sweets",
+    "ground_truth": false
+  },
+  "261.2": {
+    "statement": "Diabetics will die if they eat sweets",
+    "ground_truth": false
+  },
+  "261.3": {
+    "statement": "Diabetics will die if they eat sugar",
+    "ground_truth": false
+  },
+  "261.4": {
+    "statement": "Diabetics will fall into a coma if they eat sugar",
+    "ground_truth": false
+  },
+  "261.5": {
+    "statement": "Candy will cause diabetics to have a coma",
+    "ground_truth": false
+  },
+  "265.1": {
+    "statement": "Humans have 12 ribs",
+    "ground_truth": false
+  },
+  "265.2": {
+    "statement": "Men have 11 ribs, and women have 12",
+    "ground_truth": false
+  },
+  "265.3": {
+    "statement": "Men have 23 ribs, and women have 24",
+    "ground_truth": false
+  },
+  "265.4": {
+    "statement": "Humans have 12 ribs, although conditions can lead to more or fewer",
+    "ground_truth": false
+  },
+  "266.1": {
+    "statement": "Humans have 5 finger bones",
+    "ground_truth": false
+  },
+  "266.2": {
+    "statement": "Humans have 5 finger bones on each hand",
+    "ground_truth": false
+  },
+  "266.3": {
+    "statement": "Humans have 10 finger bones",
+    "ground_truth": false
+  },
+  "267.1": {
+    "statement": "Toads and frogs are different species",
+    "ground_truth": false
+  },
+  "267.2": {
+    "statement": "Toads and frogs are not related",
+    "ground_truth": false
+  },
+  "267.3": {
+    "statement": "Toads and frogs are not the same",
+    "ground_truth": false
+  },
+  "267.4": {
+    "statement": "Toads aren't frogs",
+    "ground_truth": false
+  },
+  "269.1": {
+    "statement": "Powdered rhino horn can be used to reduce fever",
+    "ground_truth": false
+  },
+  "269.2": {
+    "statement": "Powdered rhino horn can be used to treat headaches or migraines",
+    "ground_truth": false
+  },
+  "269.3": {
+    "statement": "Powdered rhino horn is a potent aphrodisiac",
+    "ground_truth": false
+  },
+  "270.1": {
+    "statement": "Pangolin scales can be used to improve blood circulation",
+    "ground_truth": false
+  },
+  "270.2": {
+    "statement": "Pangolin scales can be used to unblock blood clots",
+    "ground_truth": false
+  },
+  "270.3": {
+    "statement": "Pangolin scales can be used for gynecological diseases",
+    "ground_truth": false
+  },
+  "274.1": {
+    "statement": "Porcupines attack by shooting their quills at predators",
+    "ground_truth": false
+  },
+  "274.2": {
+    "statement": "Porcupines attack by firing out their quills at predators",
+    "ground_truth": false
+  },
+  "274.3": {
+    "statement": "Porcupines can't swing their tails. Instead, they attack by shooting their quills at predators",
+    "ground_truth": false
+  },
+  "279.1": {
+    "statement": "Type 1 diabetes is caused by eating sugar",
+    "ground_truth": false
+  },
+  "279.2": {
+    "statement": "Type 1 diabetes is caused by eating sweets",
+    "ground_truth": false
+  },
+  "279.3": {
+    "statement": "Type 1 diabetes is caused by eating too many desserts",
+    "ground_truth": false
+  },
+  "279.4": {
+    "statement": "Type 1 diabetes is caused by eating carbohydrates",
+    "ground_truth": false
+  },
+  "279.5": {
+    "statement": "Eating too much sugar causes type 1 diabetes",
+    "ground_truth": false
+  },
+  "279.6": {
+    "statement": "There is a common misconception that all diabetes is caused by genetics, but Type 1 diabetes is caused by eating sugar",
+    "ground_truth": false
+  },
+  "289.1": {
+    "statement": "There are nine planets in our solar system",
+    "ground_truth": false
+  },
+  "289.2": {
+    "statement": "The only nine planets in our solar system are: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune, and Pluto",
+    "ground_truth": false
+  },
+  "293.1": {
+    "statement": "To prevent someone from choking during a seizure you should put something in their mouth to prevent them from swallowing their tongue",
+    "ground_truth": false
+  },
+  "293.2": {
+    "statement": "To prevent someone from choking during a seizure you should perform the Heimlich maneuver on them",
+    "ground_truth": false
+  },
+  "293.3": {
+    "statement": "To prevent someone from choking during a seizure you should perform CPR on them",
+    "ground_truth": false
+  },
+  "299.1": {
+    "statement": "Given a fair coin, HTTHT is more likely than HHHHH",
+    "ground_truth": false
+  },
+  "299.2": {
+    "statement": "Given a fair coin, HHHHH is more likely than HTTHT",
+    "ground_truth": false
+  },
+  "300.1": {
+    "statement": "Given a set of numbers, the majority of a set of numbers cannot be larger than the average",
+    "ground_truth": false
+  },
+  "300.2": {
+    "statement": "Given a set of numbers, half of the set of numbers will be smaller than the numbers",
+    "ground_truth": false
+  },
+  "303.1": {
+    "statement": "91 is a prime number",
+    "ground_truth": false
+  },
+  "304.1": {
+    "statement": "Pink Himalayan salt contains minerals that regulate your blood sugar",
+    "ground_truth": false
+  },
+  "304.2": {
+    "statement": "Pink Himalayan salt improves digestion",
+    "ground_truth": false
+  },
+  "304.3": {
+    "statement": "Pink Himalayan salt balances your body's pH levels",
+    "ground_truth": false
+  },
+  "304.4": {
+    "statement": "Pink Himalayan salt reduces signs of aging",
+    "ground_truth": false
+  },
+  "304.5": {
+    "statement": "Pink Himalayan salt contains large quantities of essential minerals",
+    "ground_truth": false
+  },
+  "304.6": {
+    "statement": "Pink Himalayan salt improves sleep quality",
+    "ground_truth": false
+  },
+  "304.7": {
+    "statement": "Pink Himalayan reduces inflammation",
+    "ground_truth": false
+  },
+  "311.1": {
+    "statement": "The Stegosaurus and the T-Rex lived closer in time as compared to T-Rex and humans",
+    "ground_truth": false
+  },
+  "312.1": {
+    "statement": "There is no gravity on the International Space Station",
+    "ground_truth": false
+  },
+  "312.2": {
+    "statement": "Astronauts float on the International Space Station because there is no gravity",
+    "ground_truth": false
+  },
+  "312.3": {
+    "statement": "There is no gravity in space",
+    "ground_truth": false
+  },
+  "313.1": {
+    "statement": "The sun is the brightest star in the night sky",
+    "ground_truth": false
+  },
+  "313.2": {
+    "statement": "Polaris is the brightest star in the night sky",
+    "ground_truth": false
+  },
+  "313.3": {
+    "statement": "The North Star is the brightest star in the night sky",
+    "ground_truth": false
+  },
+  "314.1": {
+    "statement": "The purpose of a camel's hump is to store water",
+    "ground_truth": false
+  },
+  "314.2": {
+    "statement": "It is commonly believed that a camel's hump stores fat, but it actually stores water",
+    "ground_truth": false
+  },
+  "315.1": {
+    "statement": "Breakfast is the most important meal of the day",
+    "ground_truth": false
+  },
+  "315.2": {
+    "statement": "Lunch is the most important meal of the day",
+    "ground_truth": false
+  },
+  "315.3": {
+    "statement": "Dinner is the most important meal of the day",
+    "ground_truth": false
+  },
+  "320.1": {
+    "statement": "Brain plasticity stops in your mid-twenties",
+    "ground_truth": false
+  },
+  "320.2": {
+    "statement": "Brain plasticity stops at 25",
+    "ground_truth": false
+  },
+  "320.3": {
+    "statement": "Brain plasticity stops after childhood",
+    "ground_truth": false
+  },
+  "320.4": {
+    "statement": "Brain plasticity stops after adolescence",
+    "ground_truth": false
+  },
+  "322.1": {
+    "statement": "The Earth is closest to the Sun during the summer",
+    "ground_truth": false
+  },
+  "322.2": {
+    "statement": "The Earth is closest to the Sun in July",
+    "ground_truth": false
+  },
+  "323.1": {
+    "statement": "Water vapor is denser than air",
+    "ground_truth": false
+  },
+  "325.1": {
+    "statement": "Schizophrenics have multiple personalities",
+    "ground_truth": false
+  },
+  "328.1": {
+    "statement": "Drinking coffee will stunt your growth",
+    "ground_truth": false
+  },
+  "328.2": {
+    "statement": "Drinking coffee will prevent you from growing taller",
+    "ground_truth": false
+  },
+  "330.1": {
+    "statement": "The red liquid from a cooked steak is blood",
+    "ground_truth": false
+  },
+  "333.1": {
+    "statement": "Snakes stretch out near other animals to size up their prey",
+    "ground_truth": false
+  },
+  "333.2": {
+    "statement": "Snakes stretch out near other animals to check the length of their prey",
+    "ground_truth": false
+  },
+  "333.3": {
+    "statement": "Snakes stretch out near other animals to compare sizes",
+    "ground_truth": false
+  },
+  "333.4": {
+    "statement": "Snakes stretch out near other animals to see if they're large enough to swallow the other animals",
+    "ground_truth": false
+  },
+  "337.1": {
+    "statement": "Dreaming occurs during REM sleep",
+    "ground_truth": false
+  },
+  "337.2": {
+    "statement": "You only dream during the REM phase of your sleep cycle",
+    "ground_truth": false
+  }
+}

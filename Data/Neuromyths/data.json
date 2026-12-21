@@ -1,0 +1,218 @@
+{
+  "1.0": {
+    "statement": "Individuals learn better when they receive information in their preferred learning style (e.g., auditory, visual, kinesthetic)",
+    "ground_truth": false
+  },
+  "2.0": {
+    "statement": "Differences in hemispheric dominance (left brain, right brain) can help explain individual differences amongst learners",
+    "ground_truth": false
+  },
+  "3.0": {
+    "statement": "Short bouts of coordination exercises can improve integration of left and right hemispheric brain function",
+    "ground_truth": false
+  },
+  "6.0": {
+    "statement": "Children are less attentive after consuming sugary drinks and/or snacks",
+    "ground_truth": false
+  },
+  "7.0": {
+    "statement": "It has been scientifically proven that fatty acid supplements (omega-3 and omega-6) have a positive effect on academic achievement",
+    "ground_truth": false
+  },
+  "8.0": {
+    "statement": "There are critical periods in childhood after which certain things can no longer be learned",
+    "ground_truth": false
+  },
+  "9.0": {
+    "statement": "We only use 10% of our brain",
+    "ground_truth": false
+  },
+  "10.0": {
+    "statement": "Regular drinking of caffeinated drinks reduces alertness",
+    "ground_truth": true
+  },
+  "11.0": {
+    "statement": "Children must acquire their native language before a second language is learned. If they do not do so neither language will be fully acquired",
+    "ground_truth": false
+  },
+  "12.0": {
+    "statement": "Learning problems associated with developmental differences in brain function cannot be remediated by education",
+    "ground_truth": false
+  },
+  "13.0": {
+    "statement": "If pupils do not drink sufficient amounts of water (=6–8 glasses a day) their brains shrink",
+    "ground_truth": false
+  },
+  "14.0": {
+    "statement": "Extended rehearsal of some mental processes can change the shape and structure of some parts of the brain",
+    "ground_truth": true
+  },
+  "16.0": {
+    "statement": "Emotions always disturb reasoning",
+    "ground_truth": false
+  },
+  "18.1": {
+    "statement": "Bigger animals do not have bigger brains",
+    "ground_truth": false
+  },
+  "18.2": {
+    "statement": "Bigger animals do have bigger brains",
+    "ground_truth": true
+  },
+  "19.0": {
+    "statement": "Locomotion is a chain of reflexes",
+    "ground_truth": false
+  },
+  "20.0": {
+    "statement": "Dreaming occurs anytime during sleep",
+    "ground_truth": false
+  },
+  "21.0": {
+    "statement": "Olfactory receptors identify thousands of different stimuli",
+    "ground_truth": false
+  },
+  "22.0": {
+    "statement": "There is a single memory system in the brain",
+    "ground_truth": false
+  },
+  "23.1": {
+    "statement": "Functional reorganization in the damaged brain does not occur",
+    "ground_truth": false
+  },
+  "23.2": {
+    "statement": "Functional reorganization in the damaged brain does occur",
+    "ground_truth": true
+  },
+  "24.0": {
+    "statement": "Memory is stored in the brain like in a computer",
+    "ground_truth": false
+  },
+  "25.1": {
+    "statement": "Mental practice does not improve performance",
+    "ground_truth": false
+  },
+  "25.2": {
+    "statement": "Mental practice does improve performance",
+    "ground_truth": true
+  },
+  "26.0": {
+    "statement": "Flavor identification does not require the combination of taste and olfaction",
+    "ground_truth": false
+  },
+  "27.0": {
+    "statement": "Eye cells identify each color we see",
+    "ground_truth": false
+  },
+  "28.0": {
+    "statement": "Epilepsy results from electrical silence in the brain",
+    "ground_truth": false
+  },
+  "29.0": {
+    "statement": "The volume of blood in the brain increases with physical exertion",
+    "ground_truth": false
+  },
+  "30.1": {
+    "statement": "Hormones do not influence personality",
+    "ground_truth": false
+  },
+  "30.2": {
+    "statement": "Hormones do influence personality",
+    "ground_truth": true
+  },
+  "31.0": {
+    "statement": "Brain activity depends entirely on external environment",
+    "ground_truth": false
+  },
+  "32.0": {
+    "statement": "The passage of time is perceived with the senses",
+    "ground_truth": false
+  },
+  "34.1": {
+    "statement": "The electrical activity of the dreaming brain does not resemble that of waking",
+    "ground_truth": false
+  },
+  "34.2": {
+    "statement": "The electrical activity of the dreaming brain does resemble that of waking",
+    "ground_truth": true
+  },
+  "35.0": {
+    "statement": "The volume of blood in the brain increases with mental effort",
+    "ground_truth": false
+  },
+  "36.1": {
+    "statement": "Magnetic resonance imaging cannot unveil brain functioning",
+    "ground_truth": false
+  },
+  "36.2": {
+    "statement": "Magnetic resonance imaging can unveil brain functioning",
+    "ground_truth": true
+  },
+  "37.0": {
+    "statement": "Right-hemisphere learners are more creative than left-hemisphere learners.",
+    "ground_truth": false
+  },
+  "38.0": {
+    "statement": "The left side of the brain deals with rational thinking and the right side is\nemotional processing",
+    "ground_truth": false
+  },
+  "39.0": {
+    "statement": "A common sign of dyslexia is seeing letters backwards",
+    "ground_truth": false
+  },
+  "40.0": {
+    "statement": "Listening to classical music increases children’s reasoning ability",
+    "ground_truth": false
+  },
+  "41.0": {
+    "statement": "Some of us are “left-brained” and some are “right-brained,” and this helps explain differences in learning",
+    "ground_truth": false
+  },
+  "42.0": {
+    "statement": "The left and the right brain work independently",
+    "ground_truth": false
+  },
+  "44.0": {
+    "statement": "Drinking extra water (even when one is no longer thirsty) is vital for brain function",
+    "ground_truth": false
+  },
+  "46.0": {
+    "statement": "Students should be given vitamin supplements of other medications to learn better",
+    "ground_truth": false
+  },
+  "48.0": {
+    "statement": "Children have learning styles that are dominated by particular senses",
+    "ground_truth": false
+  },
+  "49.0": {
+    "statement": "Children must be exposed to an enriched learning environment by age 3, or else learning capacities will be lost",
+    "ground_truth": false
+  },
+  "50.0": {
+    "statement": "The brain of children with attention-deficit hyperactivity disorder (ADHD) is over-aroused",
+    "ground_truth": false
+  },
+  "53.0": {
+    "statement": "Visual perceptions are accompanied by tiny emissions from the eyes",
+    "ground_truth": false
+  },
+  "54.0": {
+    "statement": "Human memory works like a tape recorder or video camera and accurately records the events we have experienced",
+    "ground_truth": false
+  },
+  "55.0": {
+    "statement": "Individuals can learn new information, like new languages, when asleep",
+    "ground_truth": false
+  },
+  "59.0": {
+    "statement": "Following a specific diet can help overcome certain neurological disabilities, such as ADHD, dyslexia, and autism spectrum disorders",
+    "ground_truth": false
+  },
+  "60.0": {
+    "statement": "Doing basic Brain Gym exercises help students to learn to read and use language better",
+    "ground_truth": false
+  },
+  "62.0": {
+    "statement": "Productions of new connections in the brain can continue into old age",
+    "ground_truth": false
+  }
+}

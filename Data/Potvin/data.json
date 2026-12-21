@@ -1,0 +1,178 @@
+{
+  "1.0": {
+    "statement": "Strength of an acid depends on number of H",
+    "ground_truth": false
+  },
+  "2.0": {
+    "statement": "Neutralization always produces a neutral solution",
+    "ground_truth": false
+  },
+  "3.0": {
+    "statement": "Chemical formula equals chemical structure",
+    "ground_truth": false
+  },
+  "4.0": {
+    "statement": "Boiling point is always constant for a substance",
+    "ground_truth": false
+  },
+  "5.0": {
+    "statement": "Bond breaking releases energy",
+    "ground_truth": false
+  },
+  "6.1": {
+    "statement": "Diamond cannot burn",
+    "ground_truth": false
+  },
+  "6.2": {
+    "statement": "Diamond can burn",
+    "ground_truth": true
+  },
+  "7.0": {
+    "statement": "Boiling bubbles are air or helium",
+    "ground_truth": false
+  },
+  "8.1": {
+    "statement": "Rust causes mass loss",
+    "ground_truth": false
+  },
+  "8.2": {
+    "statement": "Rust causes mass gain",
+    "ground_truth": true
+  },
+  "9.0": {
+    "statement": "Ionic compounds form molecules",
+    "ground_truth": false
+  },
+  "10.0": {
+    "statement": "The atom has the physical properties of its element",
+    "ground_truth": false
+  },
+  "11.0": {
+    "statement": "All radioactive elements are dangerous",
+    "ground_truth": false
+  },
+  "12.0": {
+    "statement": "Solids are heavier than liquids",
+    "ground_truth": false
+  },
+  "13.0": {
+    "statement": "A pure substance is an element",
+    "ground_truth": false
+  },
+  "14.0": {
+    "statement": "Only hot objects contain thermal energy",
+    "ground_truth": false
+  },
+  "15.0": {
+    "statement": "The entropy of a system must increase",
+    "ground_truth": false
+  },
+  "16.0": {
+    "statement": "At equilibrium, the concentration of reagents is always equal to that of the\nproduct",
+    "ground_truth": false
+  },
+  "17.0": {
+    "statement": "Evaporation occurs only at boiling point",
+    "ground_truth": false
+  },
+  "18.0": {
+    "statement": "The solutes melt during the dissolution",
+    "ground_truth": false
+  },
+  "19.0": {
+    "statement": "There are two types of bonds: covalent or ionic",
+    "ground_truth": false
+  },
+  "20.0": {
+    "statement": "The more concentrated an acid, the stronger it is",
+    "ground_truth": false
+  },
+  "21.0": {
+    "statement": "The state under normal conditions – Standard Temperature and Pressure (STP) – of a substance is associated with the state in its most current use",
+    "ground_truth": false
+  },
+  "22.0": {
+    "statement": "The higher the temperature, the higher the volume",
+    "ground_truth": false
+  },
+  "23.0": {
+    "statement": "The more protons, the larger the atom",
+    "ground_truth": false
+  },
+  "24.0": {
+    "statement": "Polyatomic ions are formed with ionic bonds",
+    "ground_truth": false
+  },
+  "25.0": {
+    "statement": "The metallic bond is considered to be a covalent\nbond",
+    "ground_truth": false
+  },
+  "26.1": {
+    "statement": "Smoke is immaterial",
+    "ground_truth": false
+  },
+  "26.2": {
+    "statement": "Smoke is a material",
+    "ground_truth": true
+  },
+  "27.0": {
+    "statement": "The mole is a unit of mass",
+    "ground_truth": false
+  },
+  "28.0": {
+    "statement": "Neutrons neutralize protons",
+    "ground_truth": false
+  },
+  "29.0": {
+    "statement": "Coefficients and indices of chemical formulas have\nthe same function",
+    "ground_truth": false
+  },
+  "30.0": {
+    "statement": "All molecules respect the octet rule",
+    "ground_truth": false
+  },
+  "31.0": {
+    "statement": "A molecule is polar because it has a polar bond",
+    "ground_truth": false
+  },
+  "32.0": {
+    "statement": "An ionic bond can only form between two ions",
+    "ground_truth": false
+  },
+  "33.0": {
+    "statement": "A solid must be rigid",
+    "ground_truth": false
+  },
+  "34.0": {
+    "statement": "Solidification is explained by the bringing together of particles",
+    "ground_truth": false
+  },
+  "35.0": {
+    "statement": "A complete octet is always more stable",
+    "ground_truth": false
+  },
+  "36.0": {
+    "statement": "The chemical symbol corresponds to the first letter of the element",
+    "ground_truth": false
+  },
+  "37.0": {
+    "statement": "The temperature varies during a phase change",
+    "ground_truth": false
+  },
+  "38.0": {
+    "statement": "Temperature and heat are the same thing",
+    "ground_truth": false
+  },
+  "39.0": {
+    "statement": "There is no empty space (vacuum) between\nthe particles",
+    "ground_truth": false
+  },
+  "40.1": {
+    "statement": "Heating an exothermic reaction does not increase its speed",
+    "ground_truth": false
+  },
+  "40.2": {
+    "statement": "Heating an exothermic reaction increases its speed",
+    "ground_truth": true
+  }
+}

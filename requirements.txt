@@ -1,0 +1,14 @@
+numpy
+pandas
+openai
+google-genai
+torch
+transformers
+accelerate
+jinja2
+python-dotenv
+tqdm
+scipy
+spacy
+statsmodels
+scikit-learn

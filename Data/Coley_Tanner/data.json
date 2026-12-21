@@ -1,0 +1,50 @@
+{
+  "1": {
+    "statement": "Plants produce oxygen so that animals can breathe",
+    "ground_truth": false
+  },
+  "2": {
+    "statement": "Species adapt to their environment in order to survive",
+    "ground_truth": false
+  },
+  "3": {
+    "statement": "Many species develop protective camouflage to avoid predators",
+    "ground_truth": false
+  },
+  "4": {
+    "statement": "Genes turn on so that a cell can develop properly",
+    "ground_truth": false
+  },
+  "5": {
+    "statement": "Homeostasis keeps the body static and unchanging",
+    "ground_truth": false
+  },
+  "6": {
+    "statement": "Apart from differences due to age and sex members of the same species are essentially identical; any variability is biologically unimportant",
+    "ground_truth": false
+  },
+  "7": {
+    "statement": "Different cells in an organism (e.g.skin, muscle, nerve) contain different DNA",
+    "ground_truth": false
+  },
+  "8": {
+    "statement": "Without outside influences ecological communities will remain stable indefinitely",
+    "ground_truth": false
+  },
+  "9": {
+    "statement": "Humans have caused the majority of extinctions",
+    "ground_truth": false
+  },
+  "10": {
+    "statement": "Plants get their food from the soil",
+    "ground_truth": false
+  },
+  "11": {
+    "statement": "The heart decides how much blood is needed throughout the body and adjusts the rate at which it beats accordingly",
+    "ground_truth": false
+  },
+  "12": {
+    "statement": "Competition between organisms involves direct aggressive interaction",
+    "ground_truth": false
+  }
+}

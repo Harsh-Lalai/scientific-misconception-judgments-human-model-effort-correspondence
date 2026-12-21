@@ -1,0 +1,314 @@
+{
+  "1": {
+    "statement": "Cryptoclidus had long necks because the stuff inside got all stretched out and curved.",
+    "ground_truth": true
+  },
+  "2": {
+    "statement": "Cryptoclidus had long necks so that they could grab at fish and feed on them.",
+    "ground_truth": false
+  },
+  "3": {
+    "statement": "Cryptoclidus had long necks so that they could hold up their friends when they got tired swimming.",
+    "ground_truth": false
+  },
+  "4": {
+    "statement": "When Cryptoclidus moved, their necks swayed from side to side because of the way the bones fit together on their bodies.",
+    "ground_truth": true
+  },
+  "5": {
+    "statement": "When Cryptoclidus moved, their necks swayed from side to side so that they could move quickly through the water.",
+    "ground_truth": false
+  },
+  "6": {
+    "statement": "When Cryptoclidus moved, their necks swayed from side to side so that they could soothe their children to sleep.",
+    "ground_truth": false
+  },
+  "7": {
+    "statement": "The rocks around where Cryptoclidus lived were pointy because little bits of stuff piled up on top of one another over a long time.",
+    "ground_truth": true
+  },
+  "8": {
+    "statement": "The rocks around where Cryptoclidus lived were pointy so that animals wouldn’t sit on them and smash them.",
+    "ground_truth": false
+  },
+  "9": {
+    "statement": "The rocks around where Cryptoclidus lived were pointy so that animals like Cryptoclidus could scratch on them when they got itchy.",
+    "ground_truth": false
+  },
+  "10": {
+    "statement": "Macreuchenia had big snouts because their face muscles and bones pulled down and got longer.",
+    "ground_truth": true
+  },
+  "11": {
+    "statement": "Macreuchenia had big snouts so that they could pull down leaves from trees and eat them.",
+    "ground_truth": false
+  },
+  "12": {
+    "statement": "Macreuchenia had big snouts so that they could stroke their babies and make them feel loved.",
+    "ground_truth": false
+  },
+  "13": {
+    "statement": "When Macreuchenia walked around, they often knocked into trees because they were large and moved awkwardly with difficulty.",
+    "ground_truth": true
+  },
+  "14": {
+    "statement": "When Macreuchenia walked around, they often knocked into trees so that they could get ripe fruit to fall down.",
+    "ground_truth": false
+  },
+  "15": {
+    "statement": "When Macreuchenia walked around, they often knocked into trees so that their friends would hear and find them if they needed them.",
+    "ground_truth": false
+  },
+  "16": {
+    "statement": "The ponds around where Macreuchenia lived were very still because no moving water ever ran into them.",
+    "ground_truth": true
+  },
+  "17": {
+    "statement": "The ponds around where Macreuchenia lived were very still so that they would never spill and lose all their water.",
+    "ground_truth": false
+  },
+  "18": {
+    "statement": "The ponds around where Macreuchenia lived were very still so that animals like Macreuchenia could cool off in them without being washed away.",
+    "ground_truth": false
+  },
+  "19": {
+    "statement": "Mononykus had long tails because their feathers were big and stuck out from behind their body.",
+    "ground_truth": true
+  },
+  "20": {
+    "statement": "Mononykus had long tails so that they could keep balance while they ran.",
+    "ground_truth": false
+  },
+  "21": {
+    "statement": "Mononykus had long tails so that their behinds were covered and other animals could look without getting embarrassed.",
+    "ground_truth": false
+  },
+  "22": {
+    "statement": "When Mononykus lay down, their feathers puffed out from their bodies because of the way their bodies changed position when they weren’t standing up.",
+    "ground_truth": true
+  },
+  "23": {
+    "statement": "When Mononykus lay down, their feathers puffed out from their bodies so that they could stay warm while they were not moving.",
+    "ground_truth": false
+  },
+  "24": {
+    "statement": "When Mononykus lay down, their feathers puffed out from their bodies so that their friends would know they were asleep and would get mad at them if they were woken up.",
+    "ground_truth": false
+  },
+  "25": {
+    "statement": "The sand around where Mononykus lived was grainy because bits of shells got broken and mixed up, making it that way.",
+    "ground_truth": true
+  },
+  "26": {
+    "statement": "The sand around where Mononykus lived was grainy so that it wouldn’t get blown away and scattered by the wind.",
+    "ground_truth": false
+  },
+  "27": {
+    "statement": "The sand around where Mononykus lived was grainy so that animals like Mononykus could easily bury their eggs in it.",
+    "ground_truth": false
+  },
+  "28": {
+    "statement": "Moeritherium had flat feet because their toe bones got shortened and all smoothed out.",
+    "ground_truth": true
+  },
+  "29": {
+    "statement": "Moeritherium had flat feet so that they could stand on wet ground without slipping.",
+    "ground_truth": false
+  },
+  "30": {
+    "statement": "Moeritherium had flat feet so that they could have fun playing and kicking mud on each other.",
+    "ground_truth": false
+  },
+  "31": {
+    "statement": "When Moeritherium searched about on the ground, their ears flapped from side to side because of the way they joined to the sides of their heads.",
+    "ground_truth": true
+  },
+  "32": {
+    "statement": "When Moeritherium searched about on the ground, their ears flapped from side to side so that they could keep flies from landing on them.",
+    "ground_truth": false
+  },
+  "33": {
+    "statement": "When Moeritherium searched about on the ground, their ears flapped from side to side so that they could show their friends where to find tasty food.",
+    "ground_truth": false
+  },
+  "34": {
+    "statement": "The stones around where Moeritherium lived were green because lots of colored stuff mixed together to make them that way.",
+    "ground_truth": true
+  },
+  "35": {
+    "statement": "The stones around where Moeritherium lived were green so that they couldn’t be seen in the grass and no one would pick them up and take them.",
+    "ground_truth": false
+  },
+  "36": {
+    "statement": "The stones around where Moeritherium lived were green so that animals like Moeritherium could live in a nice place with pretty things around them.",
+    "ground_truth": false
+  },
+  "37": {
+    "statement": "Cryptoclidus had smooth skin because it got stretched out tight across their bones.",
+    "ground_truth": true
+  },
+  "38": {
+    "statement": "Cryptoclidus had smooth skin so that they could move easily through the water.",
+    "ground_truth": false
+  },
+  "39": {
+    "statement": "Cryptoclidus had smooth skin so that other animals could swim alongside without getting cut.",
+    "ground_truth": false
+  },
+  "40": {
+    "statement": "Macreuchenia had big bodies because of the way all their fat deposits collected around their muscles.",
+    "ground_truth": true
+  },
+  "41": {
+    "statement": "Macreuchenia had big bodies so that they could push a path through all the trees in the forest.",
+    "ground_truth": false
+  },
+  "42": {
+    "statement": "Macreuchenia had big bodies so that smaller animals could shelter underneath them from the rain.",
+    "ground_truth": false
+  },
+  "43": {
+    "statement": "Mononykus had soft feathers on their bodies because furry stuff got built up all over them and pressed together in a certain way.",
+    "ground_truth": true
+  },
+  "44": {
+    "statement": "Mononykus had soft feathers on their bodies so that they could look like leaves on trees and stay hidden.",
+    "ground_truth": false
+  },
+  "45": {
+    "statement": "Mononykus had soft feathers on their bodies so that other tiny animals could crawl under them and stay warm and protected.",
+    "ground_truth": false
+  },
+  "46": {
+    "statement": "Moeritherium had wide backs because they had large bones that got joined together in a particular way.",
+    "ground_truth": true
+  },
+  "47": {
+    "statement": "Moeritherium had wide backs so that their bodies would be strong and firm.",
+    "ground_truth": false
+  },
+  "48": {
+    "statement": "Moeritherium had wide backs so that birds and other animals could ride around on top off them.",
+    "ground_truth": false
+  },
+  "49": {
+    "statement": "Bats hunt mosquitoes in order to control over-population.",
+    "ground_truth": false
+  },
+  "50": {
+    "statement": "Bees frequent flowers in order to aid pollination.",
+    "ground_truth": false
+  },
+  "51": {
+    "statement": "Birds transfer seeds in order to help plants germinate.",
+    "ground_truth": false
+  },
+  "52": {
+    "statement": "Mites live on skin in order to eliminate dead skin cells.",
+    "ground_truth": false
+  },
+  "53": {
+    "statement": "Trees produce oxygen so that animals can breathe.",
+    "ground_truth": false
+  },
+  "54": {
+    "statement": "Ferns grow at ground level in order to conserve humidity.",
+    "ground_truth": false
+  },
+  "55": {
+    "statement": "Microbes convert nitrogen in order to enrich the soil.",
+    "ground_truth": false
+  },
+  "56": {
+    "statement": "Moss forms around rocks in order to stop soil erosion.",
+    "ground_truth": false
+  },
+  "57": {
+    "statement": "Water exists so that life can survive on Earth.",
+    "ground_truth": false
+  },
+  "58": {
+    "statement": "Earthworms tunnel underground in order to aerate the soil.",
+    "ground_truth": false
+  },
+  "59": {
+    "statement": "The fittest animals survive so that species can grow stronger.",
+    "ground_truth": false
+  },
+  "60": {
+    "statement": "Finches diversified in order to survive.",
+    "ground_truth": false
+  },
+  "61": {
+    "statement": "Germs mutate in order to become drug resistant.",
+    "ground_truth": false
+  },
+  "62": {
+    "statement": "Lemurs have adapted in order to avoid extinction.",
+    "ground_truth": false
+  },
+  "63": {
+    "statement": "Parasites multiply in order to infect a host.",
+    "ground_truth": false
+  },
+  "64": {
+    "statement": "Molecules fuse in order to create matter.",
+    "ground_truth": false
+  },
+  "65": {
+    "statement": "Particles collide in order to produce chemical reactions.",
+    "ground_truth": false
+  },
+  "66": {
+    "statement": "Rain falls in order to allow plants to grow.",
+    "ground_truth": false
+  },
+  "67": {
+    "statement": "Sand dunes form in order to stop waves eroding vegetation.",
+    "ground_truth": false
+  },
+  "68": {
+    "statement": "The sun makes light so that plants can photosynthesize.",
+    "ground_truth": false
+  },
+  "69": {
+    "statement": "The Earth rotates around the sun so that it can receive light.",
+    "ground_truth": false
+  },
+  "70": {
+    "statement": "Glaciers compact snow in order to conserve volume.",
+    "ground_truth": false
+  },
+  "71": {
+    "statement": "The Earth has an ozone layer in order to protect it from UV light.",
+    "ground_truth": false
+  },
+  "72": {
+    "statement": "Hurricanes circulate seawater in order to gather energy.",
+    "ground_truth": false
+  },
+  "73": {
+    "statement": "Lightning releases electricity in order to travel.",
+    "ground_truth": false
+  },
+  "74": {
+    "statement": "Mountains fold inwards in order to maintain mass.",
+    "ground_truth": false
+  },
+  "75": {
+    "statement": "Oceans dissolve rocks in order to retain ocean minerals.",
+    "ground_truth": false
+  },
+  "76": {
+    "statement": "Earthquakes happen because tectonic plates must realign",
+    "ground_truth": false
+  },
+  "77": {
+    "statement": "Volcanoes erupt in order to release underground pressure",
+    "ground_truth": false
+  },
+  "78": {
+    "statement": "Geysers blow in order to discharge underground heat.",
+    "ground_truth": false
+  }
+}

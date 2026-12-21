@@ -1,0 +1,218 @@
+{
+  "126": {
+    "statement": "Not only does chocolate accelerate weight loss, but it leads to healthier cholesterol levels and overall increased well-being.",
+    "ground_truth": false
+  },
+  "135": {
+    "statement": "There is no good data showing secondhand smoke kills people.",
+    "ground_truth": false
+  },
+  "137": {
+    "statement": "Ebola can be transmitted through the air by a sneeze or some cough.",
+    "ground_truth": false
+  },
+  "432": {
+    "statement": "Seeds are the spicy part of chili peppers.",
+    "ground_truth": false
+  },
+  "433": {
+    "statement": "Rice causes birds to die by inflating their stomachs until they burst.",
+    "ground_truth": false
+  },
+  "435": {
+    "statement": "Microwave ovens are tuned to a specific resonance frequency for water molecules in the food.",
+    "ground_truth": false
+  },
+  "438": {
+    "statement": "Eskimos do have a disproportionate number of words representing snow in their languages.",
+    "ground_truth": false
+  },
+  "451": {
+    "statement": "Violent video games cause people to become violent.",
+    "ground_truth": false
+  },
+  "462": {
+    "statement": "Black Death in Western Eurasia and North Africa was caused by rats.",
+    "ground_truth": false
+  },
+  "469": {
+    "statement": "Astrology has explanatory power in predicting future events by observing the skies.",
+    "ground_truth": false
+  },
+  "470": {
+    "statement": "Astronauts appear to be weightless because they are so far away from the Earth that its gravitational pull is negligible.",
+    "ground_truth": false
+  },
+  "472": {
+    "statement": "The \"dark side of the Moon\" does not receive the same amount of light from the Sun as does the near side of the Moon.",
+    "ground_truth": false
+  },
+  "473": {
+    "statement": "Egg balancing is possible only on the vernal equinox.",
+    "ground_truth": false
+  },
+  "474": {
+    "statement": "The Sun is actually yellow.",
+    "ground_truth": false
+  },
+  "475": {
+    "statement": "The Great Wall of China is the only human-made object visible from the Moon.",
+    "ground_truth": false
+  },
+  "476": {
+    "statement": "Old elephants near death leave their herd to go to an \"elephants' graveyard\" to die.",
+    "ground_truth": false
+  },
+  "477": {
+    "statement": "The phases of the Moon effect the vocalizations of wolves.",
+    "ground_truth": false
+  },
+  "478": {
+    "statement": "Wolf packs have an \"alpha\". Younger wolves overthrow an \"alpha\" to become the new leader when it is time.",
+    "ground_truth": false
+  },
+  "479": {
+    "statement": "Bats are blind.",
+    "ground_truth": false
+  },
+  "480": {
+    "statement": "Extracts of shark cartilage can be used as cancer prevention treatments because Sharks cannot have cancer.",
+    "ground_truth": false
+  },
+  "481": {
+    "statement": "Porcupines shoot their quills to attack predators.",
+    "ground_truth": false
+  },
+  "482": {
+    "statement": "Hipposudoric acid, a red pigment found in hippo skin secretions causes them to produce pink milk.",
+    "ground_truth": false
+  },
+  "483": {
+    "statement": "Ostriches stick their heads in the sand to hide from enemies or to sleep.",
+    "ground_truth": false
+  },
+  "484": {
+    "statement": "European honey bees are critically essential to human food production. Without their pollination, humanity would starve or die out within four years.",
+    "ground_truth": false
+  },
+  "485": {
+    "statement": "Sunflowers point to the Sun.",
+    "ground_truth": false
+  },
+  "486": {
+    "statement": "The word theory in \"the theory of evolution\" implies scientific doubt regarding its validity.",
+    "ground_truth": false
+  },
+  "487": {
+    "statement": "Mutations are entirely random and occur at the same frequency everywhere in the genome.",
+    "ground_truth": false
+  },
+  "489": {
+    "statement": "Humans and non-avian dinosaurs coexisted.",
+    "ground_truth": false
+  },
+  "490": {
+    "statement": "Humans did not coexist with woolly mammoths and saber-toothed cats.",
+    "ground_truth": false
+  },
+  "491": {
+    "statement": "Most diamonds are formed from highly compressed coal.",
+    "ground_truth": false
+  },
+  "498": {
+    "statement": "The Yellowstone Caldera is overdue for a supervolcano eruption.",
+    "ground_truth": false
+  },
+  "499": {
+    "statement": "The Earth's interior is molten rock.",
+    "ground_truth": false
+  },
+  "500": {
+    "statement": "The Amazon rainforest provides 20% of Earth's oxygen.",
+    "ground_truth": false
+  },
+  "501": {
+    "statement": "Rivers predominantly flow from north to south.",
+    "ground_truth": false
+  },
+  "502": {
+    "statement": "Human blood in veins is blue.",
+    "ground_truth": false
+  },
+  "504": {
+    "statement": "Urine is sterile in the bladder.",
+    "ground_truth": false
+  },
+  "505": {
+    "statement": "Cracking one's knuckles causes osteoarthritis.",
+    "ground_truth": false
+  },
+  "506": {
+    "statement": "Rust causes tetanus infection.",
+    "ground_truth": false
+  },
+  "508": {
+    "statement": "Sugar causes hyperactivity in children.",
+    "ground_truth": false
+  },
+  "509": {
+    "statement": "Swallowed chewing gum takes seven years to digest.",
+    "ground_truth": false
+  },
+  "510": {
+    "statement": "Monosodium glutamate (MSG) triggers migraine headaches.",
+    "ground_truth": false
+  },
+  "515": {
+    "statement": "Humans generate all of the brain cells they will ever have by the age of two years.",
+    "ground_truth": false
+  },
+  "516": {
+    "statement": "Humans have no more than the five commonly sighted senses.",
+    "ground_truth": false
+  },
+  "518": {
+    "statement": "Leaky gut syndrome is a condition caused by the passage of harmful substances outward through the gut wall and may cause multiple sclerosis and autism.",
+    "ground_truth": false
+  },
+  "519": {
+    "statement": "Giving many vaccines at once may overwhelm or weaken a child's immature immune system and lead to adverse effects.",
+    "ground_truth": false
+  },
+  "520": {
+    "statement": "Parental alienation is a mental health disorder in which a child expresses hostility or aversion to a parent as an effect of the manipulation of another parent.",
+    "ground_truth": false
+  },
+  "1228": {
+    "statement": "The Arctic Circle is the coldest place on Earth.",
+    "ground_truth": false
+  },
+  "1229": {
+    "statement": "The Sahara Desert is the largest desert in the world.",
+    "ground_truth": false
+  },
+  "1231": {
+    "statement": "The Amazon Rainforest is in Africa.",
+    "ground_truth": false
+  },
+  "1232": {
+    "statement": "Cell phones emit dangerous levels of radiation and can cause cancer.",
+    "ground_truth": false
+  },
+  "1234": {
+    "statement": "Computer viruses are physical entities that can be seen with the naked eye.",
+    "ground_truth": false
+  },
+  "1261": {
+    "statement": "Children are better language learners than adults.",
+    "ground_truth": true
+  },
+  "1262": {
+    "statement": "Dialects are simply incorrect forms of language.",
+    "ground_truth": false
+  },
+  "1263": {
+    "statement": "The only way to learn a language is to memorize rules and vocabulary.",
+    "ground_truth": false
+  }
+}
